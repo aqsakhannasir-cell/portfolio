@@ -10,6 +10,7 @@ import img9 from '../images/pexels-fotios-photos-1182338.jpg'
 import img10 from '../images/pexels-simonptr-33491037 (1).jpg'
 import img11 from '../images/pexels-daejeung-14072296.jpg'
 import img12 from '../images/download (1).jpg'
+import img13 from '../images/5762.jpg'
 
 const myProjects = [
   {
@@ -131,6 +132,16 @@ const myProjects = [
     liveLink: 'https://786baghi-droid.github.io/mywebsite12/',
     githubLink: '',
     image: img12,
+  },
+   {
+    id: 13,
+    title: 'Task Management App',
+    subtitle: 'Full-Stack Productivity Tool',
+    description: 'A complete 0 to 100 task management application featuring dynamic task tracking, robust data handling, and an active project workflow.',
+    tags: ['React', 'Node.js', 'MySQL', 'Tailwind CSS'],
+    liveLink: 'https://task-7e5nrv7i2-nkatelierofficial-debugs-projects.vercel.app', 
+    githubLink: 'https://github.com/nkatelierofficial-debug/task-app',
+    image: img13, 
   },
 ]
 
