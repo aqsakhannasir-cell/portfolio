@@ -1,4 +1,4 @@
-import img1 from '../images/background.jpg'
+import img1 from '../images/we are creative.jpg'
 import img2 from '../images/architect.jpg'
 import img3 from '../images/web6.jpg'
 import img4 from '../images/pexels-shkrabaanthony-4348088.jpg'
@@ -13,16 +13,16 @@ import img12 from '../images/download (1).jpg'
 import img13 from '../images/5762.jpg'
 
 const myProjects = [
-  {
-    id: 1,
-    title: 'We are creative',
-    subtitle: 'Creative Agency',
-    description: 'A bold creative agency landing experience built with clean structure and modern visual storytelling.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite6/',
-    githubLink: '',
-    image: img1,
-  },
+ {
+  id: 1,
+  title: 'We Are Creative',
+  subtitle: 'Premium Creative Agency',
+  description: 'A cutting-edge agency landing experience featuring dark glassmorphism, glowing hover effects, and premium fluid scroll animations.',
+  tags: ['HTML5', 'Bootstrap 5', 'CSS3'],
+  liveLink: 'https://we-are-creative-iota.vercel.app/',
+  githubLink: 'https://github.com/aqsakhannasir-cell/we-are-creative.git',
+  image: img1,
+},
   {
     id: 2,
     title: 'BR Architect',
