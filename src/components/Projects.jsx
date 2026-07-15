@@ -1,4 +1,5 @@
 import img1 from '../images/we are creative.jpg'
+<<<<<<< HEAD
 import img2 from '../images/bbq.jpg'
 import img3 from '../images/br architect.jpg'
 import img4 from '../images/color genreter.jpg'
@@ -26,6 +27,32 @@ const myProjects = [
     githubLink: '',
     image: img1,
   },
+=======
+import img2 from '../images/architect.jpg'
+import img3 from '../images/web6.jpg'
+import img4 from '../images/pexels-shkrabaanthony-4348088.jpg'
+import img5 from '../images/bed 2.jpg'
+import img6 from '../images/pexels-kampus-8636625.jpg'
+import img7 from '../images/istockphoto-1323401361-612x612.jpg'
+import img8 from '../images/pexels-gochrisgoxyz-1477166.jpg'
+import img9 from '../images/pexels-fotios-photos-1182338.jpg'
+import img10 from '../images/pexels-simonptr-33491037 (1).jpg'
+import img11 from '../images/pexels-daejeung-14072296.jpg'
+import img12 from '../images/download (1).jpg'
+import img13 from '../images/5762.jpg'
+
+const myProjects = [
+ {
+  id: 1,
+  title: 'We Are Creative',
+  subtitle: 'Premium Creative Agency',
+  description: 'A cutting-edge agency landing experience featuring dark glassmorphism, glowing hover effects, and premium fluid scroll animations.',
+  tags: ['HTML5', 'Bootstrap 5', 'CSS3'],
+  liveLink: 'https://we-are-creative-iota.vercel.app/',
+  githubLink: 'https://github.com/aqsakhannasir-cell/we-are-creative.git',
+  image: img1,
+},
+>>>>>>> 7ab889d6d5c3693aa576a10611709249988200c5
   {
     id: 2,
     title: 'Best BBQ',
