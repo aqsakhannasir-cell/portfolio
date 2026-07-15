@@ -1,147 +1,180 @@
-import img1 from '../images/background.jpg'
-import img2 from '../images/architect.jpg'
-import img3 from '../images/web6.jpg'
-import img4 from '../images/pexels-shkrabaanthony-4348088.jpg'
-import img5 from '../images/bed 2.jpg'
-import img6 from '../images/pexels-kampus-8636625.jpg'
-import img7 from '../images/istockphoto-1323401361-612x612.jpg'
-import img8 from '../images/pexels-gochrisgoxyz-1477166.jpg'
-import img9 from '../images/pexels-fotios-photos-1182338.jpg'
-import img10 from '../images/pexels-simonptr-33491037 (1).jpg'
-import img11 from '../images/pexels-daejeung-14072296.jpg'
-import img12 from '../images/download (1).jpg'
-import img13 from '../images/5762.jpg'
+import img1 from '../images/we are creative.jpg'
+import img2 from '../images/bbq.jpg'
+import img3 from '../images/br architect.jpg'
+import img4 from '../images/color genreter.jpg'
+import img5 from '../images/crurenct converter.jpg'
+import img6 from '../images/calligraphy.jpg'
+import img7 from '../images/grade check.jpg'
+import img9 from '../images/Hospital.jpg'
+import img10 from '../images/card match game.jpg'
+import img11 from '../images/pomodoro.jpg'
+import img12 from '../images/workout.jpg'
+import img13 from '../images/stopwatch.jpg.jpg'
+import img14 from '../images/weather.jpg'
+import img15 from '../images/skyline.jpg'
+import img16 from '../images/university.jpg'
+import img17 from '../images/task app.jpg'
 
 const myProjects = [
   {
     id: 1,
-    title: 'We are creative',
+    title: 'We are Creative',
     subtitle: 'Creative Agency',
     description: 'A bold creative agency landing experience built with clean structure and modern visual storytelling.',
     tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite6/',
+    liveLink: 'https://we-are-creative-iota.vercel.app/',
     githubLink: '',
     image: img1,
   },
   {
     id: 2,
-    title: 'BR Architect',
-    subtitle: 'Architecture Portfolio',
-    description: 'An elegant architecture showcase with a minimal layout tailored for premium visual presentation.',
+    title: 'Best BBQ',
+    subtitle: 'Restaurant Landing Page',
+    description: 'A mouthwatering restaurant landing page built for appetite, atmosphere, and strong visual impact.',
     tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite11/',
+    liveLink: 'https://bbq-website-phi.vercel.app/',
     githubLink: '',
     image: img2,
   },
   {
     id: 3,
-    title: 'Web development',
-    subtitle: 'Services Site',
-    description: 'A polished services website focused on clarity, trust, and strong conversion-driven messaging.',
+    title: 'Br Architects',
+    subtitle: 'Architecture Portfolio',
+    description: 'An elegant architecture showcase with a minimal layout tailored for premium visual presentation.',
     tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite7/',
+    liveLink: 'https://br-architects-rho.vercel.app/',
     githubLink: '',
     image: img3,
   },
   {
     id: 4,
-    title: 'Calligraphy',
-    subtitle: 'Art Portfolio',
-    description: 'An artistic portfolio concept designed to highlight form, sophistication, and refined layout balance.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://baghipc786-ux.github.io/mywebsite0/',
+    title: 'CSS Gradient Generator',
+    subtitle: 'Developer Tool',
+    description: 'A handy utility tool for creating and copying custom CSS gradients instantly.',
+    tags: ['JavaScript', 'CSS', 'HTML'],
+    liveLink: 'https://gradient-color-generator-bice.vercel.app/',
     githubLink: '',
     image: img4,
   },
   {
     id: 5,
-    title: 'Grand Hotel',
-    subtitle: 'Hospitality Website',
-    description: 'A luxury hospitality landing experience with elegant visuals and a welcoming user flow.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://baghipc786-ux.github.io/mywebsite8/',
-    githubLink: '',
+    title: 'Currency-converter',
+    subtitle: 'Utility Web App',
+    description: 'A real-time currency conversion tool with smooth interactive UI and accurate rates calculation.',
+    tags: ['JavaScript', 'API', 'HTML'],
+    liveLink: 'https://currency-converter-ivory-three-59.vercel.app/',
+    githubLink: 'https://github.com/aqsakhannasir-cell/Currency-Converter.git',
     image: img5,
   },
   {
     id: 6,
-    title: 'Creatr',
-    subtitle: 'Creative Studio',
-    description: 'A vibrant studio website that blends creativity, personality, and modern web polish.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://baghipc786-ux.github.io/mywebsite02/',
+    title: 'Calligraphy',
+    subtitle: 'Text Utility',
+    description: 'An exquisite showcase of traditional Arabic script artistry, blending timeless spiritual aesthetics with elegant, flowing geometric precision.',
+    tags: ['JavaScript', 'HTML'],
+    liveLink: 'https://calligraphy-azure.vercel.app/',
     githubLink: '',
     image: img6,
   },
   {
     id: 7,
-    title: 'Best BBQ',
-    subtitle: 'Restaurant Landing Page',
-    description: 'A mouthwatering restaurant landing page built for appetite, atmosphere, and strong visual impact.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite1/',
+    title: 'Grade-checker',
+    subtitle: 'Academic Tool',
+    description: 'A structured evaluation system portal to calculate and display student academic grades.',
+    tags: ['JavaScript', 'HTML'],
+    liveLink: 'https://grade-checker-sand.vercel.app/',
     githubLink: '',
     image: img7,
   },
   {
-    id: 8,
-    title: 'Flower Shop',
-    subtitle: 'E-Commerce Concept',
-    description: 'A charming storefront concept designed to feel warm, fresh, and inviting to browse.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite2/',
-    githubLink: '',
-    image: img8,
-  },
-  {
     id: 9,
-    title: 'Blomster Budet',
-    subtitle: 'Floral Delivery',
-    description: 'A floral delivery landing experience with a soft aesthetic and polished conversion-focused layout.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite4/',
+    title: 'City Care Hospital',
+    subtitle: 'Full-Stack Portal',
+    description: 'A comprehensive healthcare application system featuring database schema integration and dynamic navigation.',
+    tags: ['React', 'Node.js', 'CSS'],
+    liveLink: 'https://city-care-hospital-j5a1.vercel.app/',
     githubLink: '',
     image: img9,
   },
   {
     id: 10,
-    title: 'Work Out',
-    subtitle: 'Fitness Landing Page',
-    description: 'A energetic fitness landing page built to inspire action and drive engagement quickly.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite8/',
+    title: 'Memory Card Matching Game',
+    subtitle: 'Interactive Game',
+    description: 'An engaging memory card matching game built with fun logic and state management.',
+    tags: ['JavaScript', 'HTML', 'CSS'],
+    liveLink: 'https://card-match-game-beta.vercel.app/',
     githubLink: '',
     image: img10,
   },
   {
     id: 11,
-    title: 'ADP Website',
-    subtitle: 'Corporate Portal',
-    description: 'A professional corporate portal concept with a structured, credible, and modern presentation.',
-    tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite9/',
+    title: 'Pomodoro',
+    subtitle: 'Productivity App',
+    description: 'A focus timer application designed to boost productivity using the Pomodoro technique.',
+    tags: ['JavaScript', 'CSS'],
+    liveLink: 'https://pomodoro-timer-mocha-one.vercel.app/',
     githubLink: '',
     image: img11,
   },
   {
     id: 12,
-    title: 'Green Leaf',
-    subtitle: 'Eco Friendly Theme',
-    description: 'A sustainability-focused theme with a calm palette and thoughtful design rhythm.',
+    title: 'Work Out',
+    subtitle: 'Fitness Landing Page',
+    description: 'An energetic fitness landing page built to inspire action and drive engagement quickly.',
     tags: ['HTML', 'Bootstrap'],
-    liveLink: 'https://786baghi-droid.github.io/mywebsite12/',
+    liveLink: 'https://workout-eight-jade.vercel.app/',
     githubLink: '',
     image: img12,
   },
-   {
+  {
     id: 13,
-    title: 'Task Management App',
-    subtitle: 'Full-Stack Productivity Tool',
-    description: 'A complete 0 to 100 task management application featuring dynamic task tracking, robust data handling, and an active project workflow.',
-    tags: ['React', 'Node.js', 'MySQL', 'Tailwind CSS'],
-    liveLink: 'https://task-7e5nrv7i2-nkatelierofficial-debugs-projects.vercel.app', 
-    githubLink: 'https://github.com/nkatelierofficial-debug/task-app',
-    image: img13, 
+    title: 'Stopwatch',
+    subtitle: 'Utility Tool',
+    description: 'A precise stopwatch and lap-timer utility web interface.',
+    tags: ['JavaScript', 'HTML', 'CSS'],
+    liveLink: 'https://stopwatch-theta-rouge.vercel.app/',
+    githubLink: '',
+    image: img13,
+  },
+  {
+    id: 14,
+    title: 'Weather App',
+    subtitle: 'Utility App',
+    description: 'A responsive weather forecast application fetching live atmospheric data.',
+    tags: ['JavaScript', 'API', 'HTML'],
+    liveLink: 'https://weather-app-delta-three-45.vercel.app/',
+    githubLink: '',
+    image: img14,
+  },
+  {
+    id: 15,
+    title: 'Skyline Atmosphere',
+    subtitle: 'Utility App',
+    description: 'An interactive weather application consuming live API data to present hourly forecasts.',
+    tags: ['JavaScript', 'API', 'HTML'],
+    liveLink: 'https://skyline-atmosphere.vercel.app/',
+    githubLink: '',
+    image: img15,
+  },
+  {
+    id: 16,
+    title: 'University website',
+    subtitle: 'Services Site',
+    description: 'A modern and dynamic academic portal designed to connect students, faculty, and resources with seamless navigation.',
+    tags: ['HTML', 'Bootstrap'],
+    liveLink: 'https://web-uni-five.vercel.app/',
+    githubLink: '',
+    image: img16,
+  },
+  {
+    id: 17,
+    title: 'Task Mangement App',
+    subtitle: 'Services Site',
+    description: 'A modern and dynamic academic portal designed to connect students, faculty, and resources with seamless navigation.',
+    tags: ['HTML', 'Bootstrap'],
+    liveLink: 'https://task-7e5nrv7i2-nkatelierofficial-debugs-projects.vercel.app/',
+    githubLink: '',
+    image: img17,
   },
 ]
 
